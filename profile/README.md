@@ -1,16 +1,10 @@
 <p align="center">
-  <img src="images/banner.png" alt="Hearthmakers, on a sign over a voxel forest" width="100%" />
+  <a href="https://hearthmakers.the-gearfinder.org/"><img src="images/banner.png" alt="Hearthmakers" width="100%" /></a>
 </p>
 
 <p align="center">
-  <img src="images/icon-192.png" alt="Hearthmakers" width="96" />
-</p>
-
-<h1 align="center">Hearthmakers</h1>
-
-<p align="center">
-  <b>One pioneer. Your realm. A world to build together.</b><br />
-  A social voxel game of building and settling, inspired by Stonehearth, in development.
+  <strong>A cozy voxel game about building a home and venturing beyond it.</strong><br />
+  Play as one pioneer, raise a village with your colonists or chart the wilderness with friends.
 </p>
 
 <p align="center">
@@ -18,53 +12,43 @@
   <a href="https://github.com/Hearthmakers/Hearthmakers-Releases/releases?q=android&expanded=true"><img src="https://img.shields.io/badge/Download-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download for Android" /></a>
   <a href="https://discord.gg/wvG9pxJbRN"><img src="https://img.shields.io/badge/Join%20the%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Discord" /></a>
   <a href="https://hearthmakers.the-gearfinder.org"><img src="https://img.shields.io/badge/Website%20%26%20Blog-C8792A?style=for-the-badge&logo=rss&logoColor=white" alt="Website and blog" /></a>
+  <br />
+  <strong><a href="https://discord.com/activities/1564860310030913597">Play in Discord</a></strong> &nbsp; · &nbsp; <a href="https://hearthmakers.the-gearfinder.org/pages/downloads/">Downloads</a> &nbsp; · &nbsp; <a href="https://hearthmakers.the-gearfinder.org/pt-br/">Português</a>
 </p>
 
-## About the game
+## Explore The World in Discord
 
-In Hearthmakers each player is one pioneer, moved by point and click or with a controller. Your pioneer has a realm of its own, raised from a biome (temperate, desert, arctic or industrial), where you dig, build, farm and craft, and where colonists work beside you. Out in a server's public worlds there are villages, forts and dungeons to explore with friends.
+[Open the Activity](https://discord.com/activities/1564860310030913597) and choose a pioneer. Discord signs you in to the official server, where everyone shares one persistent world. Gather supplies, dig a shortcut through a hill and see what's on the other side.
 
-There is no central server: anyone can host one, each with its own accounts, and players add servers by their address. Playing alone is a server of your own, hosted by the app on your computer or phone.
+**On your first trip**, press **M** or tap the green flag to open the 3D map. Mark a destination on explored ground. When you travel in a party, your friends' discoveries appear on your map too.
 
-## Features
+## Build a settlement in the apps
 
-- **Your pioneer.** Attributes, health and stamina, experience and levels, classes, gear, and a tool belt that holds a grappling hook.
-- **Realms to shape.** Dig, fill and level the voxel ground, tunnels included, and set down workbenches and furniture.
-- **Blueprints.** An editor with walls, rooms, roofs, floors, stairs, doors and windows, and parts that turn, such as a windmill's sails. Colonists build them block by block.
-- **Colonists.** Your realm's colonists take a profession at a workbench (builder, farmer, guard, smith, miner, beekeeper, herder, engineer, botanist) and grow with their work: farms, mines, pens of animals, bee couriers, minecarts and expeditions.
-- **Research.** Tech trees for your realm and for your pioneer.
-- **Adventure.** Public worlds with folk, shops and quests, mobs of each biome, and party instances with an objective and a reward.
-- **Together.** Chat with channels, parties, trades, friends and emotes.
-- **Wherever you play.** Windows, Linux and Android. Every feature works on touch screens in landscape, and with a controller.
+For personal realms and blueprints, [download Hearthmakers for Windows, Linux or Android](https://hearthmakers.the-gearfinder.org/pages/downloads/). Start a realm in **Singleplayer** or join a community server in **Multiplayer**. Each server keeps its own characters.
 
-## Play
+Lay out rooms, stairs and a roof, then watch your builders raise the house block by block. Give a farmer a plot, bring animals home to a pen and ask your beekeeper to put a **Chonky Bee** on delivery duty.
 
-| Platform | Download |
-|---|---|
-| Windows | `Hearthmakers-Setup-<version>.exe` from the [latest release](https://github.com/Hearthmakers/Hearthmakers-Releases/releases/latest) |
-| Linux | `Hearthmakers-<version>.AppImage` from the [latest release](https://github.com/Hearthmakers/Hearthmakers-Releases/releases/latest) |
-| Android | `Hearthmakers-<version>.apk` from the [Android releases](https://github.com/Hearthmakers/Hearthmakers-Releases/releases?q=android&expanded=true) |
+<p align="center">
+  <a href="https://hearthmakers.the-gearfinder.org/gallery/biomes/"><img src="https://hearthmakers.the-gearfinder.org/content/gallery/biomes/captura-de-tela-2026-11-18-173602.png" width="24%" alt="Forest" /></a>
+  <a href="https://hearthmakers.the-gearfinder.org/gallery/biomes/"><img src="https://hearthmakers.the-gearfinder.org/content/gallery/biomes/captura-de-tela-2026-11-18-173747.png" width="24%" alt="Arctic" /></a>
+  <a href="https://hearthmakers.the-gearfinder.org/gallery/biomes/"><img src="https://hearthmakers.the-gearfinder.org/content/gallery/biomes/captura-de-tela-2026-11-18-173858.png" width="24%" alt="Desert" /></a>
+  <a href="https://hearthmakers.the-gearfinder.org/gallery/biomes/"><img src="https://hearthmakers.the-gearfinder.org/content/gallery/biomes/captura-de-tela-2026-11-18-173951.png" width="24%" alt="Industrial" /></a>
+  <br />
+  <sub>Forest &nbsp; · &nbsp; Arctic &nbsp; · &nbsp; Desert &nbsp; · &nbsp; Industrial &nbsp; · &nbsp; <a href="https://hearthmakers.the-gearfinder.org/gallery/biomes/">Gallery</a></sub>
+</p>
 
-The apps keep themselves and the game up to date. Their **Singleplayer** hosts a world of your own, for playing alone or with your home network; **Multiplayer** holds the servers you add.
+## Host a game
 
-## Host a server
+For a game at home, the app can host on your local network. For a dedicated server, download the [Windows or Linux server](https://github.com/Hearthmakers/Hearthmakers-Releases/releases?q=server&expanded=true), run it in its own folder and give your friends the address.
 
-A server is a single executable for Windows or Linux x64, with everything it needs inside. Download it from the [server releases](https://github.com/Hearthmakers/Hearthmakers-Releases/releases?q=server&expanded=true), run it in a folder of its own and set it up in a `server.env` beside it. It serves its owner a panel in the browser, on that machine only: players, worlds, backups, settings and updates.
-
-- **Pterodactyl:** import the [Hearthmakers egg](https://hearthmakers.the-gearfinder.org/server/egg-hearthmakers.json).
-- **Plugins:** make a server your own with commands, rules, rewards, events and windows. See the [Plugin API docs](https://github.com/Hearthmakers/Hearthmakers-Docs).
-
-## Repositories
-
-| Repository | What it holds |
-|---|---|
-| [Hearthmakers-Releases](https://github.com/Hearthmakers/Hearthmakers-Releases) | The desktop, Android and server downloads, and the website with the development blog |
-| [Hearthmakers-Docs](https://github.com/Hearthmakers/Hearthmakers-Docs) | Notes on the game, hosting and the Plugin API |
-
-## Community
-
-Follow the development on the [blog](https://hearthmakers.the-gearfinder.org) and talk with the team on [Discord](https://discord.gg/wvG9pxJbRN).
+[Pterodactyl egg](https://hearthmakers.the-gearfinder.org/server/egg-hearthmakers.json) · [First plugin](https://github.com/Hearthmakers/Hearthmakers-Docs/blob/master/API/Getting%20Started.md) · [Plugin API](https://github.com/Hearthmakers/Hearthmakers-Docs/blob/master/API/Plugin%20API.md)
 
 ---
 
-<p align="center"><sub>A tribute and homage to Stonehearth. Proudly made with AI.<br />© 2026 The Gearfinder Studios</sub></p>
+<p align="center">
+  <a href="https://hearthmakers.the-gearfinder.org/posts/">Development blog</a> &nbsp; · &nbsp;
+  <a href="https://github.com/Hearthmakers/Hearthmakers-Releases/releases">All releases</a> &nbsp; · &nbsp;
+  <a href="https://www.youtube.com/@Hearthmakers">YouTube</a><br />
+  <sub>In development at The Gearfinder Studios · © 2026<br />
+  A tribute to Stonehearth. Proudly made with AI.</sub>
+</p>
