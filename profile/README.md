@@ -41,7 +41,7 @@ Lay out rooms, stairs and a roof, then watch your builders raise the house block
 
 For a game at home, the app can host on your local network. For a dedicated server, download the [Windows or Linux server](https://github.com/Hearthmakers/Hearthmakers-Releases/releases?q=server&expanded=true), run it in its own folder and give your friends the address.
 
-[Pterodactyl egg](https://hearthmakers.the-gearfinder.org/server/egg-hearthmakers.json) · [First plugin](https://github.com/Hearthmakers/Hearthmakers-Docs/blob/master/API/Getting%20Started.md) · [Plugin API](https://github.com/Hearthmakers/Hearthmakers-Docs/blob/master/API/Plugin%20API.md)
+[Download the Pterodactyl egg](https://hearthmakers.the-gearfinder.org/server/download-egg.html) · [First plugin](https://github.com/Hearthmakers/Hearthmakers-Docs/blob/master/API/Getting%20Started.md) · [Plugin API](https://github.com/Hearthmakers/Hearthmakers-Docs/blob/master/API/Plugin%20API.md)
 
 ---
 
